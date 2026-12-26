@@ -31,4 +31,4 @@ This is a student project. The pro account form has no real payment behind it an
 
 Aman Ali, Hasnain Ali and Safin Mahesania
 
-A separate model that finds motorcycles in photos is in [motorcycle-detection](https://github.com/hasnain2609/motorcycle-detection).
+A separate model that finds motorcycles in photos is in [motorcycle-detection](https://github.com/hasnainali-ux/motorcycle-detection).
